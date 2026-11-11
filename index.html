@@ -1,0 +1,225 @@
+<html>
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPLUNK BEAMING SITE | Official Invitation</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        theme: {
+                            deepDark: '#050505',
+                            cardBg: '#0f0f10',
+                            cardBorder: 'rgba(255, 255, 255, 0.2)'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    animation: {
+                        'glow-pulse': 'glowPulse 3s ease-in-out infinite alternate',
+                        'float': 'float 5s ease-in-out infinite',
+                        'shimmer': 'shimmer 4s infinite linear',
+                    },
+                    keyframes: {
+                        glowPulse: {
+                            '0%': { boxShadow: '0 0 20px 2px rgba(255, 255, 255, 0.15), 0 0 40px -10px rgba(255, 255, 255, 0.1)' },
+                            '100%': { boxShadow: '0 0 35px 8px rgba(255, 255, 255, 0.4), 0 0 60px 5px rgba(255, 255, 255, 0.2)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-12px)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200% 0' },
+                            '100%': { backgroundPosition: '200% 0' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Pure White Ambient Glow FX Background */
+        .ambient-glow-white {
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.12) 0%, rgba(0,0,0,0) 70%);
+        }
+
+        /* Glassmorphic backdrop blur */
+        .glass-card {
+            background: rgba(15, 15, 16, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+
+        /* Black & White Animated border glow */
+        .animated-border {
+            position: relative;
+        }
+        .animated-border::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            border-radius: 1.5rem;
+            padding: 2px;
+            background: linear-gradient(135deg, #ffffff, #444444, #ffffff, #111111);
+            background-size: 300% 300%;
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            animation: shimmer 5s ease infinite;
+        }
+    </style>
+</head>
+<body class="bg-theme-deepDark text-white font-sans min-h-screen flex flex-col justify-between overflow-x-hidden selection:bg-white selection:text-black">
+
+    <!-- Ambient Glow FX Background (Pure White) -->
+    <div class="fixed inset-0 pointer-events-none z-0">
+        <div class="absolute -top-32 -left-32 w-[500px] h-[500px] ambient-glow-white rounded-full filter blur-3xl animate-float"></div>
+        <div class="absolute -bottom-32 -right-32 w-[500px] h-[500px] ambient-glow-white rounded-full filter blur-3xl animate-float" style="animation-delay: -2.5s;"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] ambient-glow-white opacity-40 rounded-full filter blur-3xl"></div>
+    </div>
+
+    <!-- Notification Toast (For copying link) -->
+    <div id="toast" class="fixed top-6 right-6 z-50 bg-white text-black font-semibold px-5 py-3 rounded-xl shadow-2xl transform translate-y-[-180%] transition-transform duration-300 flex items-center gap-2 border border-gray-300">
+        <i class="fa-solid fa-circle-check text-black"></i>
+        <span id="toast-message">Discord invite link copied!</span>
+    </div>
+
+    <!-- Header / Brand Navigation -->
+    <header class="relative z-10 w-full max-w-5xl mx-auto px-6 py-8 flex justify-center items-center">
+        <div class="flex items-center gap-3 bg-white/5 backdrop-blur-md px-6 py-2.5 rounded-full border border-white/20 shadow-lg">
+            <span class="w-2.5 h-2.5 rounded-full bg-white animate-ping"></span>
+            <h1 class="font-black tracking-wider text-lg sm:text-xl text-white uppercase">
+                SPLUNK BEAMING SITE
+            </h1>
+        </div>
+    </header>
+
+    <!-- Main Content Center -->
+    <main class="relative z-10 my-auto py-8 px-4 flex flex-col items-center justify-center">
+        
+        <!-- Invitation Glass Card -->
+        <div class="w-full max-w-md glass-card rounded-3xl p-8 shadow-2xl animated-border animate-glow-pulse transition-all duration-300 hover:scale-[1.01]">
+            
+            <!-- Profile / Avatar Section -->
+            <div class="flex flex-col items-center text-center">
+                <div class="relative group mb-5">
+                    <!-- Pure White Glow behind profile picture -->
+                    <div class="absolute -inset-1.5 bg-gradient-to-r from-white via-gray-400 to-white rounded-full blur-md opacity-80 group-hover:opacity-100 transition duration-300"></div>
+                    
+                    <!-- Main Image / PFP -->
+                    <div class="relative w-28 h-28 rounded-full overflow-hidden border-2 border-white/80 shadow-2xl bg-theme-deepDark">
+                        <img id="main-pfp" 
+                             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2NBrHLXAts15F0Rgnoa529DfgCFT7OhQNYMwQvmMSFkez6MYIKu3-SAq_&s=10" 
+                             alt="SPLUNK BEAMING SITE Avatar" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+
+                    <!-- Online Status Indicator Dot (Monochrome Pure White) -->
+                    <span class="absolute bottom-1 right-1 w-6 h-6 bg-white border-4 border-theme-cardBg rounded-full shadow-lg" title="Online & Ready"></span>
+                </div>
+
+                <!-- Inviter Title -->
+                <p class="text-xs uppercase tracking-widest font-bold text-gray-300 mb-1 flex items-center gap-2">
+                    <i class="fa-solid fa-bolt text-white"></i> BE ONE OF OUR MEMBERS
+                </p>
+
+                <!-- Server Title -->
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mb-3">
+                    SPLUNK BEAMING SITE
+                </h2>
+
+                <!-- Short Tagline / Description -->
+                <p class="text-gray-400 text-sm leading-relaxed mb-6 max-w-xs">
+                    NO.1 BEAMING SITE IN THE WORLD YOU CAN HACK ANY ACCOUNT USING THIS.
+                </p>
+
+                <!-- Realtime Online Counter Banner (Pure White Accent) -->
+                <div class="w-full flex items-center justify-center gap-6 bg-white/[0.05] border border-white/15 rounded-2xl py-3 px-4 mb-8 backdrop-blur-sm">
+                    <div class="flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-white animate-pulse"></span>
+                        <span class="text-xs font-semibold text-gray-300"><strong class="text-white font-bold" id="online-num">186,842</strong> Online</span>
+                    </div>
+                    <div class="h-4 w-px bg-white/20"></div>
+                    <div class="flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-gray-500"></span>
+                        <span class="text-xs font-semibold text-gray-300"><strong class="text-white font-bold">283,238</strong> Members</span>
+                    </div>
+                </div>
+
+                <!-- SINGLE MAIN BUTTON (BLACK & WHITE MONOCHROME) -->
+                <div class="w-full">
+                    <!-- 
+                        GO TO WEBSITE LINK 
+                        Note: Palitan mo ang URL sa ibaba kapag ready na ang website link mo!
+                    -->
+                    <a id="website-btn" 
+                       href="https://app.beamers.si/u/BEAMERHUB" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       class="w-full flex items-center justify-center gap-3 bg-white hover:bg-gray-200 text-black font-extrabold py-4 px-6 rounded-2xl transition-all duration-300 transform hover:-translate-y-1 shadow-lg shadow-white/20 group">
+                        <i class="fa-solid fa-globe text-xl transition-transform group-hover:rotate-12"></i>
+                        <span class="tracking-wide">GO TO WEBSITE</span>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 py-6 text-center text-xs text-gray-500">
+        <p>© 2026 SPLUNK BEAMING SITE. All rights reserved.</p>
+    </footer>
+
+    <!-- Interactive Script -->
+    <script>
+        // Copy link or custom interactions if needed
+        function copyLink(text) {
+            const dummy = document.createElement("input");
+            document.body.appendChild(dummy);
+            dummy.value = text;
+            dummy.select();
+            document.execCommand("copy");
+            document.body.removeChild(dummy);
+            
+            const toast = document.getElementById("toast");
+            toast.classList.remove("translate-y-[-180%]");
+            toast.classList.add("translate-y-0");
+
+            setTimeout(() => {
+                toast.classList.remove("translate-y-0");
+                toast.classList.add("translate-y-[-180%]");
+            }, 3000);
+        }
+
+        // Live Online Number fluctuation simulation for realistic feeling
+        setInterval(() => {
+            const onlineElem = document.getElementById("online-num");
+            if (onlineElem) {
+                let current = parseInt(onlineElem.innerText.replace(',', ''));
+                let change = Math.floor(Math.random() * 5) - 2;
+                onlineElem.innerText = (current + change).toLocaleString();
+            }
+        }, 4000);
+    </script>
+</body>
+</html>
